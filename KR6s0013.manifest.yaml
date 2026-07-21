@@ -36,7 +36,7 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6s0013_000.yaml, hash: 'sha256:c13174821560f385950684e8c11b961752e5236ea7df194c2d4e671625ca7bef'}
+  - {seq: 0, filename: KR6s0013_000.yaml, hash: 'sha256:85b98a70f86a47d7faa9fdc670b52540f6caf593cb662bb327aa0c050fad6007'}
   - {seq: 1, filename: KR6s0013_001.yaml, hash: 'sha256:be834dbf9332dc2480ba3251264455d9b029b879a6824a08d12af0b50b4790c3'}
   - {seq: 2, filename: KR6s0013_002.yaml, hash: 'sha256:1e9d999262b8b74a766a223fec25e5f97b0e8b63eb387bc8812ff44547a450df'}
   - {seq: 3, filename: KR6s0013_003.yaml, hash: 'sha256:1c05b36a478cff669beea938ed28257818e02b59f95956d2d5740c6cb67de27d'}
@@ -138,7 +138,7 @@ assets:
   - {seq: 99, filename: KR6s0013_099.yaml, hash: 'sha256:1e4bae06150c81c3b7a96291f3239110692668363c3ae53ab493ac7a7fad5557'}
   - {seq: 100, filename: KR6s0013_100.yaml, hash: 'sha256:06144334540d255aba23b7d891be08bd85b17fbf5d4f4493331a089d6ec4f2e0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6s0013_000.markers.yaml, hash: 'sha256:6cb94ed8743472da033612faf857ca50738de52d48ac493ebe904c4c093a2b86'}
+  - {seq: 0, role: markers, filename: assets/KR6s0013_000.markers.yaml, hash: 'sha256:56331446fadc0adec5703f7629cbe1fd2d86b90700748480bbde43a023408a28'}
   - {seq: 1, role: markers, filename: assets/KR6s0013_001.markers.yaml, hash: 'sha256:615df154552757bd5ebe169fc82fc878a7ade20bad81431f67f751bfaa6ed77b'}
   - {seq: 2, role: markers, filename: assets/KR6s0013_002.markers.yaml, hash: 'sha256:cd3c9ad3d34b00ad24bbf0f8d60e6e030c0eac6a8e1ddcc33337d63a6c020663'}
   - {seq: 3, role: markers, filename: assets/KR6s0013_003.markers.yaml, hash: 'sha256:47e2afff29b468e9bad15e09a64d68e30b60e22c1c13facdb0768578428ed765'}
@@ -244,7 +244,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0013_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 新收一切藏經音義序
@@ -254,7 +254,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0013_T_000-mulu-2
     span:
-    - front
+    - body
     - 553
     - 553
   label: 一切經音義序
@@ -50200,7 +50200,7 @@ table_of_contents:
   label: 重校一切經音義序
   type: mulu
   level: 1
-hash: sha256:0ebfa5dad3114c7ecd17547d29944fc2d35829f34fc51a74ec68996b11b0caf9
+hash: sha256:6b730cde1e1038d41bb9a9f35d8939f9357eafc2c260e1cbaacf1a123679abfb
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
